@@ -4,6 +4,8 @@
 This project demonstrates a simple 2-tier architecture deployment using Ansible on AWS EC2 instances. 
 The setup includes an Application Server running Nginx and PHP, and a Database Server running MariaDB.
 Ansible is used to automate package installation, service management, and basic application deployment.
+
+
 ![](./img/overview.png)
 
 ## Architecture
@@ -76,3 +78,4 @@ This project helps beginners understand Ansible fundamentals by implementing a r
 Piyush Dalvi  
 GitHub: https://github.com/dalvipiyush07  
 LinkedIn: https://www.linkedin.com/in/piyush-dalvi-5b1499382/
+
